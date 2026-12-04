@@ -27,7 +27,7 @@ import pandas as pd
 import streamlit as st
 
 # ---------------------------------------------------------------- settings
-DATA_DIR = Path(os.environ.get("DASH_DATA_DIR", r"D:\Share\TransferReport\Output"))
+DATA_DIR = Path(os.environ.get("DASH_DATA_DIR", str(Path(__file__).parent / "data")))
 BANNER = Path(__file__).parent / "banner.png"   # put banner.png in the same folder as this script
 FILE_PATTERN = "*Transfer_Lookup_*.xlsx"   # newest matching file is shown
 SHEET = "Result"
